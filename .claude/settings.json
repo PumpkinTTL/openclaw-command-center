@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/search.py \"modern minimal flat\" --domain style -n 3)",
+      "Bash(python scripts/search.py \"dashboard dark modern\" --domain color -n 2)",
+      "Bash(python scripts/search.py \"modern tech professional\" --domain typography -n 2)",
+      "Bash(python scripts/search.py \"components layout\" --stack vue -n 2)"
+    ]
+  }
+}

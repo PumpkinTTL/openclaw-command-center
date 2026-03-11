@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/search.py \"dashboard analytics monitoring\" --domain product -n 3)"
+    ]
+  }
+}
